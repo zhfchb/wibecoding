@@ -35,6 +35,8 @@ def api(route):
     assert method == 'GET', (method, path)
     if path.endswith('/company/members'):
         data = [{'userId': 1, 'username': '岗位创建人'}, {'userId': 2, 'username': 'HR只读成员'}]
+    elif path.endswith('/positions/1/interviews'):
+        data = []
     elif path.endswith('/positions'):
         data = [job]
     elif path.endswith('/positions/1'):
